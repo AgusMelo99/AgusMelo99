@@ -72,7 +72,7 @@ Plataforma e-commerce full stack en producción con catálogo dinámico, autenti
 **Tecnologías:** React 19 · Vite · React Router · Context API · Node.js · Express 5 · MongoDB Atlas · JWT · bcrypt · Vercel · Render  
 **Estado:** Terminado (Proyecto Integrador — Certificación Full Stack ITBA)
 
-🌐 [Demo en vivo](https://muebleria-hermanos-jota-g11.vercel.app/) · 📂 [muebleriaApp](https://github.com/AgusMelo99/muebleriaApp](https://github.com/Ticran/muebleriaApp))
+🌐 [Demo en vivo](https://muebleria-hermanos-jota-g11.vercel.app/) · 📂 [muebleriaApp](https://github.com/AgusMelo99/muebleriaApp)
 
 ---
 
